@@ -1,0 +1,17 @@
+{
+  "name": "ara481-contraste",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Exame local de contraste WCAG entre cores, com paletas acessíveis, daltonismo simulado e ajuste mínimo. Nada sai da máquina.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "serve": "node src/main.ts serve",
+    "grafico": "node src/main.ts grafico",
+    "test": "node --test tests/*.test.ts"
+  },
+  "license": "MIT"
+}
