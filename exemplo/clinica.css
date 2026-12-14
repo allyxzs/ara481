@@ -1,0 +1,34 @@
+/* Ficha da clínica fictícia — pares para o `bin/ara481 scan exemplo`. */
+
+body {
+  color: #1A1A2E;
+  background-color: #FFFFFF;
+}
+
+.rodape {
+  color: #777777;
+  background: #FFFFFF;
+  font-size: 12px;
+}
+
+.aviso {
+  color: #F9A825;
+  background-color: #FFFFFF;
+  font-weight: bold;
+}
+
+.botao-receita {
+  color: #FFFFFF;
+  background-color: #00695C;
+}
+
+.carimbo {
+  color: #B00020;
+  background: #F5F0E6;
+  border: 2px solid #B00020;
+}
+
+.link-ficha {
+  color: #1565C0;
+  background-color: #F5F0E6;
+}
