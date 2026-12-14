@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 481 Contraste: tabela de Snellen emoldurada com faixa vermelha e verde">
+  <rect x="18" y="14" width="204" height="212" rx="6" fill="#2B2118"/>
+  <rect x="30" y="26" width="180" height="188" fill="#FFFFFF"/>
+  <rect x="30" y="26" width="90" height="12" fill="#C62828"/>
+  <rect x="120" y="26" width="90" height="12" fill="#2E7D32"/>
+  <text x="120" y="104" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="bold" fill="#1A1A2E">E</text>
+  <text x="120" y="140" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" letter-spacing="8" fill="#B00020">FP</text>
+  <text x="120" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" letter-spacing="6" fill="#00695C">TOZ</text>
+  <text x="120" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="bold" letter-spacing="4" fill="#777777">LPED</text>
+  <rect x="30" y="200" width="180" height="5" fill="#C62828"/>
+  <rect x="30" y="208" width="180" height="5" fill="#2E7D32"/>
+</svg>
